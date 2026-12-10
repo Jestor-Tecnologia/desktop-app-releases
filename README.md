@@ -1,8 +1,10 @@
 # Jestor desktop app
 
-Downloads of the [Jestor](https://www.jestor.com) desktop app for Linux.
+Where to get the [Jestor](https://www.jestor.com) desktop app:
 
-On macOS and Windows, install Jestor from the Mac App Store or the Microsoft Store.
+- **macOS**: install it from the [App Store](https://apps.apple.com/app/jestor/id1551731294)
+- **Windows**: install it from the [Microsoft Store](https://apps.microsoft.com/detail/9pl0tzdhj5v0)
+- **Linux**: follow the instructions below
 
 ## Install on Debian and Ubuntu
 
@@ -39,7 +41,7 @@ Keep the file where you want the app to stay: Jestor runs from it.
 
 The AppImage does not start on Ubuntu 24.04 or later, which blocks the browser sandbox of apps that are not installed. Use the `.deb` there.
 
-## Updates
+## Updates on Linux
 
 Jestor looks for new versions by itself, downloads them and asks you to restart to finish the update. You can also look for one in **Help > Check for Updates…**
 
