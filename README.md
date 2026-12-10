@@ -1,37 +1,50 @@
 # Jestor desktop app
 
-Releases of the [Jestor](https://www.jestor.com) desktop app.
+Downloads of the [Jestor](https://www.jestor.com) desktop app for Linux.
 
-This repository only holds the release files. On macOS and Windows, install Jestor from the Mac App Store or the Microsoft Store.
+On macOS and Windows, install Jestor from the Mac App Store or the Microsoft Store.
 
-## Linux
+## Install on Debian and Ubuntu
 
-Download the file for your system from the [latest release](https://github.com/Jestor-Tecnologia/desktop-app-releases/releases/latest):
-
-| System                          | File                               |
-| ------------------------------- | ---------------------------------- |
-| Debian, Ubuntu (Intel/AMD)      | `jestor-<version>-amd64.deb`       |
-| Debian, Ubuntu (ARM)            | `jestor-<version>-arm64.deb`       |
-| Other distributions (Intel/AMD) | `jestor-<version>-x86_64.AppImage` |
-| Other distributions (ARM)       | `jestor-<version>-arm64.AppImage`  |
-
-### .deb
+Run these two commands in a terminal. They download the latest version and install it:
 
 ```sh
-sudo apt install ./jestor-<version>-amd64.deb
+wget "https://github.com/Jestor-Tecnologia/desktop-app-releases/releases/latest/download/jestor-$(dpkg --print-architecture).deb"
+sudo apt install "./jestor-$(dpkg --print-architecture).deb"
 ```
 
-### AppImage
+Jestor is then in the applications menu.
+
+To install without a terminal, download the file and open it with the software installer of your system:
+
+- [jestor-amd64.deb](https://github.com/Jestor-Tecnologia/desktop-app-releases/releases/latest/download/jestor-amd64.deb) for Intel and AMD computers (most of them)
+- [jestor-arm64.deb](https://github.com/Jestor-Tecnologia/desktop-app-releases/releases/latest/download/jestor-arm64.deb) for ARM computers
+
+## Install on other distributions
+
+Jestor comes as an AppImage: one file that runs without being installed. Download it, allow it to run and open it:
 
 ```sh
-chmod +x jestor-<version>-x86_64.AppImage
-./jestor-<version>-x86_64.AppImage
+wget https://github.com/Jestor-Tecnologia/desktop-app-releases/releases/latest/download/jestor-x86_64.AppImage
+chmod +x jestor-x86_64.AppImage
+./jestor-x86_64.AppImage
 ```
+
+On ARM computers, use `jestor-arm64.AppImage` in those commands. The files can also be downloaded here:
+
+- [jestor-x86_64.AppImage](https://github.com/Jestor-Tecnologia/desktop-app-releases/releases/latest/download/jestor-x86_64.AppImage) for Intel and AMD computers (most of them)
+- [jestor-arm64.AppImage](https://github.com/Jestor-Tecnologia/desktop-app-releases/releases/latest/download/jestor-arm64.AppImage) for ARM computers
+
+Keep the file where you want the app to stay: Jestor runs from it.
 
 The AppImage does not start on Ubuntu 24.04 or later, which blocks the browser sandbox of apps that are not installed. Use the `.deb` there.
 
-### Updates
+## Updates
 
-The app looks for new versions by itself, downloads them and asks you to restart to finish the update. You can also look for one in **Help > Check for Updates…**
+Jestor looks for new versions by itself, downloads them and asks you to restart to finish the update. You can also look for one in **Help > Check for Updates…**
 
-Installing an update of the `.deb` asks for your password, like installing it did.
+Updating the version installed from the `.deb` asks for your password, like installing it did.
+
+## All versions
+
+Every version is in the [releases](https://github.com/Jestor-Tecnologia/desktop-app-releases/releases) of this repository.
